@@ -1,7 +1,7 @@
 {
   "versionCode": 21,
   "versionName": "1.11",
-  "apkUrl": "TiQuiz-1.10.apk",
-  "notes": "云端更新流程测试",
-  "sha256": ""
+  "apkUrl": "TiQuiz-1.11.apk",
+  "notes": "修复检查更新缓存问题，完善云端更新流程",
+  "sha256": "595add15c2e89f1181789668e859a12bccbd7a7645422a08a8d2d4992359ec38"
 }
