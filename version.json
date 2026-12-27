@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.10",
+  "versionCode": 21,
+  "versionName": "1.11",
   "apkUrl": "TiQuiz-1.10.apk",
-  "notes": "首次云端更新测试版本",
+  "notes": "云端更新流程测试",
   "sha256": ""
 }
