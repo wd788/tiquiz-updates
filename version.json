@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.22",
-  "apkUrl": "TiQuiz-1.22.apk",
-  "notes": "题目管理页删除按钮移到顶部",
-  "sha256": "890dffa297985d87ce4986c94f0e7a69767ca8291cfd955802ccb70a7877056e"
+  "versionCode": 34,
+  "versionName": "1.24",
+  "apkUrl": "TiQuiz-1.24.apk",
+  "notes": "修复首次安装题库为空时首页不显示识别作业入口的问题",
+  "sha256": "43caf2f89b70dcfe7046ef3e55d7095b38eddd29b7d30525a5982990b324eb38"
 }
