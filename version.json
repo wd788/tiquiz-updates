@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.11",
-  "apkUrl": "TiQuiz-1.11.apk",
-  "notes": "修复检查更新缓存问题，完善云端更新流程",
-  "sha256": "595add15c2e89f1181789668e859a12bccbd7a7645422a08a8d2d4992359ec38"
+  "versionCode": 29,
+  "versionName": "1.19",
+  "apkUrl": "TiQuiz-1.19.apk",
+  "notes": "修复答题后返回再进入选项可再次点击的问题",
+  "sha256": "96dc01643eb07f72e8696f078771a59151928f9085acf6fafc547210fd83725e"
 }
