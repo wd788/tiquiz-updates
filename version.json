@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.19",
-  "apkUrl": "TiQuiz-1.19.apk",
-  "notes": "修复答题后返回再进入选项可再次点击的问题",
-  "sha256": "96dc01643eb07f72e8696f078771a59151928f9085acf6fafc547210fd83725e"
+  "versionCode": 32,
+  "versionName": "1.22",
+  "apkUrl": "TiQuiz-1.22.apk",
+  "notes": "题目管理页删除按钮移到顶部",
+  "sha256": "890dffa297985d87ce4986c94f0e7a69767ca8291cfd955802ccb70a7877056e"
 }
