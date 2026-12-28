@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.27",
-  "apkUrl": "TiQuiz-1.27.apk",
-  "notes": "分类名称固定为课程名 · 作业名",
-  "sha256": "9bb44fae7cccc83da5a361d53c3b02bc50d65b65f10922a986d7e43ab1a22e17"
+  "versionCode": 38,
+  "versionName": "1.28",
+  "apkUrl": "TiQuiz-1.28.apk",
+  "notes": "首页新增在线人数显示",
+  "sha256": "8bb6d6ede6bc38c49fc6a7a9eeccc8de4f6c9111069401b4e62c5dff8d27a4a9"
 }
