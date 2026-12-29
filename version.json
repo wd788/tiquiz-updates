@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "1.47",
-  "apkUrl": "TiQuiz-1.47.apk",
-  "notes": "正式版：优化了。",
-  "sha256": "992e77671771557ae82ec892d1d8bf0604258a8a45b6ac281271a362481e7bc4"
+  "versionCode": 58,
+  "versionName": "1.48",
+  "apkUrl": "TiQuiz-1.48.apk",
+  "notes": "修复切题后画面停在上题、点选项才刷新；修复点击被误判过期。",
+  "sha256": "4a91b7edec3a137c7f9d4d9b1132ee5acf1f7cc14e4179c9b2ba72928dfb0c92"
 }
