@@ -1,7 +1,7 @@
 {
   "versionCode": 44,
-  "versionName": "1.34",
-  "apkUrl": "TiQuiz-1.34.apk",
-  "notes": "正式版：增强液态玻璃效果，重做首页玻璃卡片、悬浮透镜和流体背景；保留经典外观切换，答题内容保持清晰。",
+  "versionName": "1.47",
+  "apkUrl": "TiQuiz-1.47.apk",
+  "notes": "正式版：优化了。",
   "sha256": "992e77671771557ae82ec892d1d8bf0604258a8a45b6ac281271a362481e7bc4"
 }
