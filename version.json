@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "1.63",
-  "apkUrl": "TiQuiz-1.63.apk",
-  "sha256": "82b1df932e516980d321c48097411e525167396dbfd330a3c8deb51d369d2a31",
-  "notes": "修复导入选择题和判断题因多行答案、AI讲解尾注不显示红绿的问题。旧记录仅恢复核对显示，不追溯改分。"
+  "versionCode": 74,
+  "versionName": "1.64",
+  "apkUrl": "TiQuiz-1.64.apk",
+  "sha256": "294008f0c1fa9c4f4b838b133d482680cc7dd5c1212414fd4d64e774636724c6",
+  "notes": "过滤空白的 AI 讲解标签；缺少解析可单题生成并保存；填空点一次即聚焦输入，支持多空分行与直接核对。"
 }
