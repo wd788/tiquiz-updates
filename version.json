@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "1.75",
-  "apkUrl": "TiQuiz-1.75.apk",
-  "sha256": "fe52da5750d8db01b89aebb0057aec1ac87aa1b48f4312e647694692eb8c3af0",
-  "notes": "Glasmio 0.1.8 扩展至首页、刷题、题库、助手和设置，精简安装包。最低 Android 12。"
+  "versionCode": 86,
+  "versionName": "1.76",
+  "apkUrl": "TiQuiz-1.76.apk",
+  "sha256": "fcb4037106e4b5632742dd38b1018bd301e65dbe02cafa67dad8da6bbbec4d4b",
+  "notes": "设置首页精简为五个入口，新增赞助作者和保存微信赞赏码。"
 }
